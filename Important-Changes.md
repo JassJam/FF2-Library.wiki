@@ -64,10 +64,10 @@ Check [This Section](https://github.com/VSH2-Devs/Vs-Saxton-Hale-2/wiki/Using-Co
 	"<enum>"  "PATH2"
 	"<enum>"  "PATH3"
 }
-"download"
-{
-	"1"  "PATH"
-	"2"  "PATH2"
-	"3"  "PATH3"
-}
+///"download"
+///{
+///	"1"  "PATH"
+///	"2"  "PATH2"
+///	"3"  "PATH3"
+///}
 ```

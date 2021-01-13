@@ -1,6 +1,6 @@
 ## Compiling Old Plugins
 Generally you only need to add ```#define FF2_USING_AUTO_PLUGIN``` or ```#define FF2_USING_AUTO_PLUGIN__OLD``` and remove ```#include <freak_fortress_2_subplugin>``` and it should compile fine.
-You can always check this Library to see some examples on how to update/make your own plugin
+You can always check this Library to see some examples on how to update/make your own plugin.
 
 
 **FF2_USING_AUTO_PLUGIN**: Allows you to obtain your own ```this_plugin_name``` dynamically and re-forward your plugin to ```FF2_OnAbility2```.

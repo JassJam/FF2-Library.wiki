@@ -1,5 +1,6 @@
 file name: **ff2_vsh2defaults.ff2**
 
+### GENERIC:
 # **rage_cbs_bowrage**:
 | Argument name                    | Default Value                   | Description                        |
 | :---                             |     :---:                       |          :---                      |
@@ -135,3 +136,41 @@ file name: **ff2_vsh2defaults.ff2**
 | minimum                   | "10.0"                          | min rage to charge                                                        |
 | maximum                   | "100.0"                         | max rage to charge                                                        |
 | duration                  | "0.25"                          | charge duration                                                           |
+
+### SPECIALS:
+# **model_projectile_replace**:
+| Argument name             | Default Value                   | Description                                                               |
+| :---                      |     :---:                       |          :---                                                             |
+| projectile                | ""                              | projectile classname                                                      |
+| model                     | ""                              | model path name                                                           |
+
+# **spawn_many_objects_on_death**:
+| Argument name             | Default Value                   | Description                                                               |
+| :---                      |     :---:                       |          :---                                                             |
+| classname                 | ""                              | entity classname                                                          |
+| model                     | ""                              | model path name                                                           |
+| skin                      | "0"                             | entity skin                                                               |
+| amount                    | "14"                            | number of entities to spawn                                               |
+| distance                  | "30.0"                          | spawn altitude                                                            |
+
+# **special_cbs_multimelee**:
+| Argument name             | Default Value                   | Description                                                               |
+| :---                      |     :---:                       |          :---                                                             |
+| attributes                | "68 ; 2 ; 2 ; 3.1 ; 275 ; 1"    | melee's attributes                                                        |
+
+# **special_dissolve**:
+| Argument name             | Default Value                   | Description                                                               |
+| :---                      |     :---:                       |          :---                                                             |
+
+# **special_dropprop**:
+| Argument name             | Default Value                   | Description                                                     |
+| :---                      |     :---:                       |          :---                                                   |
+| model                     | ""                              | model path name                                                 |
+| remove ragdolls           | "0"                             | if true, removes ragdoll                                        |
+| duration                  | "0.0"                           | entity life-time                                                |
+
+# **special_noanims**:
+| Argument name             | Default Value                   | Description                                                   |
+| :---                      |     :---:                       |          :---                                                 |
+| custom model animation    | "0"                             | entity life-time                                              |
+| custom model rotates      | "0.0"                           | spawn altitude                                                |

@@ -1,6 +1,6 @@
 Note: not everything is documented here
 
-## "slot" or "arg0"
+## Ability Slot (arg0)
 Everything slot related will be different, but the changes is for a good reason.
 Instead of spamming the config with same abilities but different slots, now you can do them all at once!
 
@@ -36,7 +36,7 @@ Note: Same thing is considered with "sound_ability"
 }
 ```
 
-## "ability"
+## Ability Section
 If you did notice, if didn't have to use "abilityXYZ" as a key. 
 And let's be real, it's annoying the fact that you have to enumerate every ability from 1 to N
 With VSH2, as long as your ability start with "Ability" or "ability" and have an unique key, it should work just fine!
@@ -55,7 +55,7 @@ With VSH2, as long as your ability start with "Ability" or "ability" and have an
 }
 ```
 
-## ConfigMap's special enumeration
+## ConfigMap's Special Enumeration
 Check [This Section](https://github.com/VSH2-Devs/Vs-Saxton-Hale-2/wiki/Using-ConfigMap-(Tutorial)), since it's already well explain by Nergal.
 ```
 "download"

@@ -1,3 +1,5 @@
+Note: not everything is documented here
+
 ## "slot" or "arg0"
 Everything slot related will be different, but the changes is for a good reason.
 Instead of spamming the config with same abilities but different slots, now you can do them all at once!
